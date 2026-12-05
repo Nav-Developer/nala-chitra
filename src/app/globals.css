@@ -1,0 +1,73 @@
+@import "tailwindcss";
+
+:root {
+  --bg-cream: #fcf8ee;
+  --bg-card: #fffdf7;
+  --bg-sand: #f4ebd4;
+  --veg-green: #164b23;
+  --veg-green-mid: #236b33;
+  --veg-mint: #e8f3ea;
+  --gold: #c48f28;
+  --gold-bright: #d9a73e;
+  --gold-soft: #f9edd2;
+  --espresso: #2a150a;
+  --wood-brown: #4a2414;
+  --brick-maroon: #6b2d1f;
+  --text-primary: #24140b;
+  --text-muted: #593e2e;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  body {
+    background-color: var(--bg-cream);
+    color: var(--text-primary);
+    font-family: var(--font-sans), var(--font-tamil), system-ui, -apple-system, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-sans), var(--font-tamil), system-ui, sans-serif;
+  }
+}
+
+.font-script {
+  font-family: var(--font-script), var(--font-tamil), cursive;
+}
+
+.font-tamil {
+  font-family: var(--font-tamil), var(--font-sans), sans-serif;
+}
+
+/* Subtle decorative leaf-vein / woven banana-leaf background pattern */
+.bg-leaf-pattern {
+  background-color: var(--bg-cream);
+  background-image: radial-gradient(rgba(22, 75, 35, 0.055) 1px, transparent 1px),
+    radial-gradient(rgba(196, 143, 40, 0.06) 1px, transparent 1px);
+  background-size: 28px 28px;
+  background-position: 0 0, 14px 14px;
+}
+
+.gold-border-ring {
+  border: 1.5px solid rgba(196, 143, 40, 0.45);
+}
+
+/* Smooth fade-in utility */
+@keyframes softRise {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-soft-rise {
+  animation: softRise 0.55s ease-out both;
+}
