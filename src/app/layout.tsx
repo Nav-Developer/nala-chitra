@@ -1,28 +1,18 @@
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
-import { Plus_Jakarta_Sans, Caveat, Noto_Sans_Tamil } from "next/font/google";
+import "@fontsource/plus-jakarta-sans/400.css";
+import "@fontsource/plus-jakarta-sans/500.css";
+import "@fontsource/plus-jakarta-sans/600.css";
+import "@fontsource/plus-jakarta-sans/700.css";
+import "@fontsource/plus-jakarta-sans/800.css";
+import "@fontsource/caveat/600.css";
+import "@fontsource/caveat/700.css";
+import "@fontsource/noto-sans-tamil/400.css";
+import "@fontsource/noto-sans-tamil/500.css";
+import "@fontsource/noto-sans-tamil/600.css";
+import "@fontsource/noto-sans-tamil/700.css";
+import "@fontsource/noto-sans-tamil/800.css";
 import "./globals.css";
-
-const plusJakarta = Plus_Jakarta_Sans({
-  subsets: ["latin"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const caveat = Caveat({
-  subsets: ["latin"],
-  weight: ["600", "700"],
-  variable: "--font-script",
-  display: "swap",
-});
-
-const notoTamil = Noto_Sans_Tamil({
-  subsets: ["tamil"],
-  weight: ["400", "500", "600", "700", "800"],
-  variable: "--font-tamil",
-  display: "swap",
-});
 
 const SITE_URL = "https://nalachitrarestaurant.in";
 const MAPS_URL =
@@ -139,10 +129,7 @@ const restaurantJsonLd = {
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html
-      lang="en"
-      className={`${plusJakarta.variable} ${caveat.variable} ${notoTamil.variable}`}
-    >
+    <html lang="en">
       <body className="min-h-screen bg-[#FCF8EE] text-[#24140B] antialiased selection:bg-[#164B23] selection:text-[#FCF8EE]">
         <script
           type="application/ld+json"

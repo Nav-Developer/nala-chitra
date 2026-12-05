@@ -1,6 +1,9 @@
 @import "tailwindcss";
 
 :root {
+  --font-sans: "Plus Jakarta Sans";
+  --font-script: "Caveat";
+  --font-tamil: "Noto Sans Tamil";
   --bg-cream: #fcf8ee;
   --bg-card: #fffdf7;
   --bg-sand: #f4ebd4;
